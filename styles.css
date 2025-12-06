@@ -73,3 +73,31 @@ main {
   color: #555;
 }
 
+.nav {
+  margin-top: 8px;
+}
+
+.nav a {
+  margin-right: 12px;
+}
+
+.season-table tbody tr:nth-child(odd) {
+  background: #f9f9f9;
+}
+
+@media (max-width: 600px) {
+  .season-table {
+    font-size: 14px;
+  }
+  .season-table th,
+  .season-table td {
+    padding: 4px;
+  }
+  .section {
+    padding: 8px;
+  }
+  .image-wrapper img {
+    width: 100%;
+  }
+}
+
