@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+}
+
+a {
+  color: #0044cc;
+}
+
+.hero {
+  padding: 12px;
+  background: #f2f2f2;
+}
+
+.brand {
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.tagline {
+  margin: 0;
+}
+
+main {
+  padding: 12px;
+}
+
+.section {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.section h1,
+.section h2 {
+  margin: 0 0 8px;
+}
+
+.section p {
+  margin: 0 0 8px;
+}
+
+.idea-list {
+  margin: 0 0 8px 18px;
+}
+
+.links a {
+  margin-right: 8px;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.season-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.season-table th,
+.season-table td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+}
+
+.footer {
+  padding: 12px;
+  color: #555;
+}
+
